@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "license": "MIT",
   "devDependencies": {
-    "wrangler": "^4.171.1"
+    "wrangler": "^4.172.1"
   },
   "overrides": {
     "@actions/github": {
