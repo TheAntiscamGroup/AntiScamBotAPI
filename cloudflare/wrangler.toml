@@ -9,6 +9,9 @@ send_metrics = false
 enabled = false
 head_sampling_rate = 0.5
 
+[[tail_consumers]]
+service = "taillogger"
+
 [[kv_namespaces]]
 binding = "TOKEN_LIST"
 id = "6b2fc82222f24d07b37400a3fd752cab"
